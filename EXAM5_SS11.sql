@@ -59,7 +59,6 @@ END //
 DELIMITER ;
 
 DELIMITER //
-
 CREATE PROCEDURE sp_TransferPatient(
     IN p_patient_id INT,
     IN p_target_dept_id INT
